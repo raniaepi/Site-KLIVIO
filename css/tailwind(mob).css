@@ -1,0 +1,29 @@
+/* Classe réutilisable pour le dégradé rose/violet sur une bannière */
+.kitty-gradient-overlay {
+  background: linear-gradient(
+    135deg,
+    rgba(244, 114, 182, 0.75),
+    rgba(192, 132, 252, 0.75)
+  );
+}
+
+/* Classe réutilisable pour les cartes */
+.kitty-card {
+  background-color: #ffffff;
+  border: 2px solid #fbcfe8;
+  border-radius: 12px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.kitty-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 24px rgba(244, 114, 182, 0.25);
+}
+
+/* Classe réutilisable pour le badge de prix */
+.kitty-price-tag {
+  background-color: #db2777;
+  color: #ffffff;
+  font-weight: 700;
+  border-radius: 9999px;
+}

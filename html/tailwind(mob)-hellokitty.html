@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Klivio — Édition Tailwind Hello Kitty</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="style-hellokitty.css" />
+</head>
+<body class="flex min-h-screen flex-col">
+
+<!-- Bannière Hero avec image + dégradé semi-transparent -->
+  <section
+    class="relative flex min-h-[420px] flex-col items-center justify-center bg-[url('images/hello-kitty-hero.jpg')] bg-cover bg-center px-5 py-12 text-center"
+  >
+    <!-- Dégradé au-dessus de la photo (change pink-400 / purple-400 si tu veux d'autres couleurs) -->
+    <div
+      class="pointer-events-none absolute inset-0 bg-gradient-to-br from-pink-400/75 to-purple-400/75"
+    ></div>
+<!-- Contenu au-dessus du dégradé -->
+    <div class="relative z-10 max-w-2xl">
+      <p class="mt-3 text-sm font-semibold uppercase tracking-wide text-slate-900 sm:text-base">
+
+  <!-- HEADER -->
+  <header class="sticky top-0 z-50 bg-slate-900 text-white shadow">
+    <div class="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-4 px-5 py-3.5">
+      <div class="flex items-center gap-6">
+        <a href="#" class="text-2xl font-extrabold tracking-tight text-white">
+          Kli<span class="text-pink-400">vio</span>
+        </a>
+        <a href="#populaires" class="text-sm font-medium text-pink-100 hover:text-pink-300">
+          Les formations
+        </a>
+      </div>
+
+      <form class="order-3 w-full md:order-2 md:w-72 lg:w-80">
+        <input
+          type="search"
+          placeholder="Rechercher"
+          class="w-full rounded-md bg-white px-3.5 py-1.5 text-sm text-slate-900 placeholder-slate-400 outline-none focus:ring-2 focus:ring-pink-400"
+        />
+      </form>
+
+      <div class="order-2 flex items-center gap-2.5 md:order-3">
+        <a
+          href="#contact"
+          class="rounded-md bg-white px-3.5 py-1.5 text-xs font-semibold text-slate-900 hover:bg-pink-100"
+        >
+          Connexion
+        </a>
+        <a
+          href="#populaires"
+          class="kitty-btn rounded-md bg-pink-400 px-3.5 py-1.5 text-xs font-bold text-slate-950"
+        >
+          Inscription
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1">
+<!-- 1. HERO -->
+    <section
+      class="relative flex min-h-[450px] flex-col items-center justify-center bg-[url('images/hello-kitty-hero.jpg')] bg-cover bg-center px-5 py-16 text-center"
+    >
+      <div class="pointer-events-none absolute inset-0 kitty-gradient-overlay"></div>
+      <img src="../images/IMG_3343.JPG">
+      <div class="relative z-10 max-w-3xl">
+        <h1 class="text-3xl font-black uppercase tracking-tight text-slate-950 sm:text-5xl">
+          Klivio, l'allié de votre progression
+        </h1>
+        <p class="mt-3 text-xs font-bold uppercase tracking-wider text-slate-900 sm:text-base">
+          Les meilleures formations sur le développement personnel
+        </p>
+        <a
+          href="#populaires"
+          class="kitty-btn mt-6 inline-block rounded-md bg-pink-500 px-6 py-2.5 text-sm font-bold text-white shadow"
+        >
+          En savoir plus
+        </a>
+      </div>
+    </section>
+
+    <!-- 2. LES FORMATIONS POPULAIRES -->
+    <section id="populaires" class="bg-white py-14">
+      <div class="mx-auto max-w-6xl px-5">
+        <h2 class="mb-8 text-2xl font-extrabold text-slate-900">
+          Les formations populaires
+        </h2>
+
+        <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+          <!-- Carte 1 -->
+          <article class="kitty-card overflow-hidden">
+            <div class="relative h-44 w-full">
+              <img src="../images/images:hello kitty.jpeg" alt="Parler en public" class="h-full w-full object-cover" />
+              <span class="kitty-price-tag absolute bottom-3 right-3 rounded-full bg-slate-900 px-3 py-1
+              text-m font-bold text-white">15,99 €</span>
+              </span>
+            </div>
+            <div class="p-4">
+              <h3 class="font-bold text-slate-900">Parler en public</h3>
+              <p class="text-xs font-medium text-pink-600">Sonia Lefèvre | Coach prise de parole</p>
+              <p class="mt-1 text-xs text-amber-400">★★★★★</p>
+              <p class="mt-2 text-xs leading-relaxed text-slate-600">
+                Gagnez en aisance et captez votre auditoire.
+              </p>
+            </div>
+          </article>
+
+          <!-- Carte 2 -->
+          <article class="kitty-card overflow-hidden">
+            <div class="relative h-44 w-full">
+              <img src="../images/images- (h) doudou.jpeg" alt="Gérer le stress" class="h-full w-full object-cover" />
+              <span class="kitty-price-tag absolute bottom-3 right-3 rounded-full bg-slate-900 px-3 py-1
+              text-m font-bold text-white">15,99 €</span>
+              </span>
+            </div>
+            <div class="p-4">
+              <h3 class="font-bold text-slate-900">Gérer le stress</h3>
+              <p class="text-xs font-medium text-pink-600">Lucie Garnier | Formatrice</p>
+              <p class="mt-1 text-xs text-amber-400">★★★★★</p>
+              <p class="mt-2 text-xs leading-relaxed text-slate-600">
+                Apprenez à rester serein face aux défis.
+              </p>
+            </div>
+          </article>
+
+          <!-- Carte 3 -->
+          <article class="kitty-card overflow-hidden">
+            <div class="relative h-44 w-full">
+              <img src="../images/hello-kitty travail.avif" alt="Travailler en équipe" class="h-full w-full object-cover" />
+              <span class="kitty-price-tag absolute bottom-3 right-3 rounded-full bg-slate-900 px-3 py-1
+              text-m font-bold text-white">15,99 €</span>
+              </span>
+            </div>
+            <div class="p-4">
+              <h3 class="font-bold text-slate-900">Travailler en équipe</h3>
+              <p class="text-xs font-medium text-pink-600">David Moreau | Expert</p>
+              <p class="mt-1 text-xs text-amber-400">★★★★★</p>
+              <p class="mt-2 text-xs leading-relaxed text-slate-600">
+                Collaborez efficacement, même à distance.
+              </p>
+            </div>
+          </article>
+
+          <!-- Carte 4 -->
+          <article class="kitty-card overflow-hidden">
+            <div class="relative h-44 w-full">
+              <img src="../images/hello kitty temps.jpeg" alt="Gérer son temps" class="h-full w-full object-cover" />
+              <span class="kitty-price-tag absolute bottom-3 right-3 rounded-full bg-slate-900 px-3 py-1
+              text-m font-bold text-white">15,99 €</span>
+              </span>
+            </div>
+            <div class="p-4">
+              <h3 class="font-bold text-slate-900">Gérer son temps</h3>
+              <p class="text-xs font-medium text-pink-600">Claire Dubois | Coach organisation</p>
+              <p class="mt-1 text-xs text-amber-400">★★★★★</p>
+              <p class="mt-2 text-xs leading-relaxed text-slate-600">
+                Optimisez vos journées et gagnez en efficacité.
+              </p>
+            </div>
+          </article>
+        </div>
+
+        <div class="mt-9 text-center">
+          <a href="#recentes" class="kitty-btn inline-block rounded-md bg-pink-500 px-5 py-2.5 text-xs font-bold text-white">
+            Voir plus de formations
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. LES FORMATIONS RÉCENTES -->
+    <section id="recentes" class="bg-slate-900 py-14 text-white">
+      <div class="mx-auto max-w-6xl px-5">
+        <h2 class="mb-8 text-2xl font-extrabold text-white">
+          Les formations récentes
+        </h2>
+
+        <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+          <!-- Carte 5 -->
+          <article class="kitty-card overflow-hidden text-slate-900">
+            <div class="relative h-44 w-full">
+              <img src="../images/rose pastel.jpeg" alt="Mieux communiquer" class="h-full w-full object-cover" />
+              <span class="kitty-price-tag absolute bottom-3 right-3 rounded-full bg-slate-900 px-3 py-1
+              text-m font-bold text-white">15,99 €</span>">
+              </span>
+            </div>
+            <div class="p-4">
+              <h3 class="font-bold text-slate-900">Mieux communiquer</h3>
+              <p class="text-xs font-medium text-pink-600">Julien Martel | Coach en comm.</p>
+              <p class="mt-1 text-xs text-amber-400">★★★★★</p>
+              <p class="mt-2 text-xs leading-relaxed text-slate-600">
+                Améliorez vos échanges et votre impact relationnel.
+              </p>
+            </div>
+          </article>
+
+          <!-- Carte 6 -->
+          <article class="kitty-card overflow-hidden text-slate-900">
+            <div class="relative h-44 w-full">
+              <img src="../images/rose pastel.jpeg" alt="Maîtriser ses émotions" class="h-full w-full object-cover" />
+              <span class="kitty-price-tag absolute bottom-3 right-3 rounded-full bg-slate-900 px-3 py-1
+              text-m font-bold text-white">15,99 €</span>">
+              </span>
+            </div>
+            <div class="p-4">
+              <h3 class="font-bold text-slate-900">Maîtriser ses émotions</h3>
+              <p class="text-xs font-medium text-pink-600">Amel Benali | Psy. du travail</p>
+              <p class="mt-1 text-xs text-amber-400">★★★★★</p>
+              <p class="mt-2 text-xs leading-relaxed text-slate-600">
+                Développez calme et intelligence émotionnelle.
+              </p>
+            </div>
+          </article>
+
+          <!-- Carte 7 -->
+          <article class="kitty-card overflow-hidden text-slate-900">
+            <div class="relative h-44 w-full">
+              <img src="../images/rose pastel.jpeg" alt="Résoudre les problèmes" class="h-full w-full object-cover" />
+              <span class="kitty-price-tag absolute bottom-3 right-3 rounded-full bg-slate-900 px-3 py-1
+              text-m font-bold text-white">15,99 €</span>">
+              </span>
+            </div>
+            <div class="p-4">
+              <h3 class="font-bold text-slate-900">Résoudre les problèmes</h3>
+              <p class="text-xs font-medium text-pink-600">Thomas Rivière | Expert</p>
+              <p class="mt-1 text-xs text-amber-400">★★★★★</p>
+              <p class="mt-2 text-xs leading-relaxed text-slate-600">
+                Analysez, décidez et trouvez des solutions durables.
+              </p>
+            </div>
+          </article>
+
+          <!-- Carte 8 -->
+          <article class="kitty-card overflow-hidden text-slate-900">
+            <div class="relative h-44 w-full">
+              <img src="../images/rose pastel.jpeg" alt="Leadership positif" class="h-full w-full object-cover" />
+              <span class="kitty-price-tag absolute bottom-3 right-3 rounded-full bg-slate-900 px-3 py-1
+              text-m font-bold text-white">15,99 €</span>">
+              </span>
+            </div>
+            <div class="p-4">
+              <h3 class="font-bold text-slate-900">Leadership positif</h3>
+              <p class="text-xs font-medium text-pink-600">Marc Nguyen | Consultant</p>
+              <p class="mt-1 text-xs text-amber-400">★★★★★</p>
+              <p class="mt-2 text-xs leading-relaxed text-slate-600">
+                Inspirez, motivez et fédérez votre équipe.
+              </p>
+            </div>
+          </article>
+        </div>
+
+        <div class="mt-9 text-center">
+          <a href="#avantages" class="kitty-btn inline-block rounded-md bg-pink-500 px-5 py-2.5 text-xs font-bold text-white">
+            Voir plus de formations
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. AVIS CLIENTS -->
+    <section id="avis" class="bg-pink-50 py-14">
+      <div class="mx-auto max-w-5xl px-5">
+        <h2 class="mb-10 text-center text-2xl font-extrabold uppercase tracking-wide text-slate-900">
+          Avis clients
+        </h2>
+
+        <div class="grid gap-8 md:grid-cols-2">
+          <div class="kitty-card p-6">
+            <div class="flex items-center gap-4">
+              <img
+                src="../images/ profil avis.png"
+                alt="Juliette"
+                class="h-14 w-14 rounded-full object-cover ring-2 ring-pink-300"
+              />
+              <div>
+                <h3 class="font-bold text-slate-900">Juliette</h3>
+                <p class="text-xs text-amber-400">★★★★★</p>
+              </div>
+            </div>
+            <p class="mt-4 text-xs leading-relaxed text-slate-600">
+              J'ai trouvé le parcours très bien structuré : vidéos courtes, quizzes pertinents et projets pratiques qui m'ont permis d'appliquer immédiatement les notions. L'interface est claire et la progression est motivante — parfait pour se former en autonomie.
+            </p>
+          </div>
+
+          <div class="kitty-card p-6">
+            <div class="flex items-center gap-4">
+              <img
+                src="../images/photo avis.jpeg"
+                alt="Camille"
+                class="h-14 w-14 rounded-full object-cover ring-2 ring-pink-300"
+              />
+              <div>
+                <h3 class="font-bold text-slate-900">Camille</h3>
+                <p class="text-xs text-amber-400">★★★★★</p>
+              </div>
+            </div>
+            <p class="mt-4 text-xs leading-relaxed text-slate-600">
+              Bon équilibre entre théorie et pratique. Les chapitres sont détaillés, et le support et les corrections automatiques ont vraiment aidé. Idéal pour démarrer et progresser rapidement.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. LES AVANTAGES KLIVIO -->
+    <section id="avantages" class="bg-white py-14">
+      <div class="mx-auto grid max-w-6xl items-center gap-10 px-5 md:grid-cols-2">
+        <div>
+          <h2 class="mb-6 text-2xl font-extrabold uppercase text-slate-900">
+            Les avantages Klivio
+          </h2>
+          <ul class="space-y-3 text-sm text-slate-700">
+            <li class="flex items-center gap-3">
+              <span class="font-bold text-pink-500">↗</span>
+              <span>Suivi de sa progression</span>
+            </li>
+            <li class="flex items-center gap-3">
+              <span class="font-bold text-pink-500">✎</span>
+              <span>Exercices et QCM pour la mise en pratique</span>
+            </li>
+            <li class="flex items-center gap-3">
+              <span class="font-bold text-pink-500">↓</span>
+              <span>Possibilité de télécharger/imprimer les formations</span>
+            </li>
+            <li class="flex items-center gap-3">
+              <span class="font-bold text-pink-500">★</span>
+              <span>Contenu qualitatif et vérifié</span>
+            </li>
+            <li class="flex items-center gap-3">
+              <span class="font-bold text-pink-500">↻</span>
+              <span>Suivi en autonomie, 24h/24, 7j/7</span>
+            </li>
+            <li class="flex items-center gap-3">
+              <span class="font-bold text-pink-500">💬</span>
+              <span>Espaces d'échanges dédiés pour poser ses questions sur les formations</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="overflow-hidden rounded-xl border-4 border-pink-200 shadow-md">
+          <img
+            src="../images/avantages.avif"
+            alt="Les avantages Klivio"
+            class="h-72 w-full object-cover"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. CRÉEZ VOS FORMATIONS AVEC KLIVIO -->
+    <section class="kitty-gradient-banner py-14 text-slate-950">
+      <div class="mx-auto grid max-w-6xl items-center gap-10 px-5 md:grid-cols-2">
+        <div class="overflow-hidden rounded-xl border-4 border-white/80 shadow-md">
+          <img
+            src="../images/creer vos formation.png"
+            alt="Créez vos formations avec Klivio"
+            class="h-72 w-full object-cover"
+          />
+        </div>
+
+        <div>
+          <h2 class="mb-6 text-2xl font-extrabold uppercase">
+            Créez vos formations avec Klivio
+          </h2>
+          <ul class="space-y-3 text-sm font-medium text-slate-900">
+            <li class="flex items-start gap-3">
+              <span class="font-bold text-pink-700">✦</span>
+              <span>Commission unique, au pourcentage sur les ventes</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="font-bold text-pink-700">♡</span>
+              <span>Mise en avant sur la plateforme</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="font-bold text-pink-700">✎</span>
+              <span>Contrôle total sur le cours : contenu, prix</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="font-bold text-pink-700">⚙</span>
+              <span>Fonctionnalités avancées : espace commentaires, possibilité de créer des QCM, exercices, vidéos, téléchargement en PDF, suivi des statistiques des ventes, gestion de codes promos, gestion de la facturation, etc</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="font-bold text-pink-700">🎀</span>
+              <span>Le professeur reste 100% propriétaire de sa formation et conserve tous ses droits d'auteur</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. À PROPOS DE KLIVIO -->
+    <section id="apropos" class="bg-white">
+      <div class="mx-auto grid max-w-6xl items-stretch md:grid-cols-2">
+        <div class="flex flex-col justify-center px-6 py-14 md:px-10">
+          <h2 class="mb-5 text-2xl font-extrabold uppercase text-slate-900">
+            À propos de Klivio
+          </h2>
+          <p class="text-sm leading-relaxed text-slate-600">
+            Chez Klivio, nous défendons des valeurs fondamentales qui définissent notre approche éducative. Nous nous engageons à assurer une rémunération équitable pour les créateurs de contenu, reconnaissant la qualité de leur travail.
+          </p>
+          <p class="mt-4 text-sm leading-relaxed text-slate-600">
+            Favorisant l'autonomie d'apprentissage, notre plateforme offre la flexibilité nécessaire pour explorer divers sujets. La transparence est au cœur de notre démarche, garantissant une clarté totale sur les formations que les instructeurs proposent. Ensemble, ces valeurs forment le socle d'une éducation enrichissante et équitable, guidant notre mission d'offrir des opportunités d'apprentissage de qualité.
+          </p>
+        </div>
+
+        <div class="flex min-h-[300px] items-center justify-center bg-slate-900 p-8">
+          <span class="text-5xl font-extrabold tracking-tight text-white">
+            Kli<span class="text-pink-400">vio</span>
+          </span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. NOUS CONTACTER -->
+    <section id="contact" class="bg-pink-50/70 py-14">
+      <div class="mx-auto max-w-4xl px-5">
+        <h2 class="mb-8 text-center text-2xl font-extrabold uppercase text-slate-900">
+          Nous contacter
+        </h2>
+
+        <form class="space-y-4">
+          <div class="grid gap-4 sm:grid-cols-2">
+            <input
+              type="text"
+              placeholder="Nom"
+              class="w-full rounded-sm bg-slate-800 px-4 py-2.5 text-sm text-white placeholder-slate-300 outline-none focus:ring-2 focus:ring-pink-400"
+            />
+            <input
+              type="email"
+              placeholder="Email"
+              class="w-full rounded-sm bg-slate-800 px-4 py-2.5 text-sm text-white placeholder-slate-300 outline-none focus:ring-2 focus:ring-pink-400"
+            />
+          </div>
+
+          <textarea
+            rows="6"
+            placeholder="Votre message"
+            class="w-full rounded-sm bg-slate-800 px-4 py-3 text-sm text-white placeholder-slate-300 outline-none focus:ring-2 focus:ring-pink-400"
+          ></textarea>
+
+          <div class="text-center">
+            <button
+              type="submit"
+              class="kitty-btn inline-block rounded-sm bg-pink-500 px-12 py-2.5 text-xs font-bold text-white"
+            >
+              Envoyer
+            </button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FILET DÉGRADÉ AVANT FOOTER -->
+  <div class="h-3 w-full kitty-gradient-banner"></div>
+
+  <!-- FOOTER -->
+  <footer class="bg-slate-900 py-12 text-white">
+    <div class="mx-auto max-w-6xl px-5">
+      <div class="grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
+        <div>
+          <p class="text-3xl font-extrabold tracking-tight text-white">
+            Kli<span class="text-pink-400">vio</span>
+          </p>
+        </div>
+
+        <div>
+          <h3 class="mb-3 text-sm font-bold text-white">Mentions légales</h3>
+          <ul class="space-y-1.5 text-xs text-slate-300">
+            <li><a href="#" class="hover:text-pink-300">CGU</a></li>
+            <li><a href="#" class="hover:text-pink-300">CGV</a></li>
+            <li><a href="#" class="hover:text-pink-300">FAQ</a></li>
+            <li><a href="#contact" class="hover:text-pink-300">Contact</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="mb-3 text-sm font-bold text-white">Coordonnées</h3>
+          <ul class="space-y-1.5 text-xs text-slate-300">
+            <li>📍 1 place république, 75003 Paris</li>
+            <li>📞 01.02.03.04.05</li>
+            <li>✉️ contact@klivio.fr</li>
+          </ul>
+        </div>
+
+        <div class="flex flex-col items-start gap-2.5 lg:items-end">
+          <a
+            href="#contact"
+            class="rounded-md bg-white px-4 py-1.5 text-xs font-semibold text-slate-900 hover:bg-pink-100"
+          >
+            Connexion
+          </a>
+          <a
+            href="#populaires"
+            class="kitty-btn rounded-md bg-pink-400 px-4 py-1.5 text-xs font-bold text-slate-950"
+          >
+            Inscription
+          </a>
+        </div>
+      </div>
+
+      <div class="mt-10 flex flex-col items-center justify-between gap-4 border-t border-slate-700 pt-6 text-xs text-slate-400 sm:flex-row">
+        <p>© Klivio - 2025</p>
+        <div class="flex items-center gap-3 text-white">
+          <span>Suivez-nous</span>
+          <a href="#" class="hover:text-pink-300">f</a>
+          <a href="#" class="hover:text-pink-300">𝕏</a>
+          <a href="#" class="hover:text-pink-300">◎</a>
+          <a href="#" class="hover:text-pink-300">in</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

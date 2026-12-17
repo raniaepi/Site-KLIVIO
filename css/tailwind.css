@@ -1,0 +1,78 @@
+:root {
+  --rose-principal: #f472b6;
+  --rose-fonce: #db2777;
+  --rose-clair: #fbcfe8;
+  --violet-doux: #c084fc;
+  --fond-doux: #fff5f9;
+  --navy: #0f172a;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  background-color: var(--fond-doux);
+  color: var(--navy);
+}
+
+/* Dégradé semi-transparent pour laisser voir l'image Hello Kitty en fond */
+.kitty-gradient-overlay {
+  background: linear-gradient(
+    135deg,
+    rgba(244, 114, 182, 0.45),
+    rgba(192, 132, 252, 0.45)
+  );
+}
+
+/* Dégradé plein pour la section "Créez vos formations" et le filet du footer */
+.kitty-gradient-banner {
+  background: linear-gradient(
+    90deg,
+    #f472b6 0%,
+    #e879f9 55%,
+    #93c5fd 100%
+  );
+}
+
+/* Boutons */
+.kitty-btn {
+  transition: transform 0.2s ease, background-color 0.2s ease, color 0.2s ease;
+}
+
+.kitty-btn:hover {
+  background-color: var(--rose-fonce);
+  color: #ffffff;
+  transform: translateY(-2px);
+}
+
+/* Cartes de formation et avis */
+.kitty-card {
+  background-color: #ffffff;
+  border: 2px solid var(--rose-clair);
+  border-radius: 10px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.kitty-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 24px rgba(244, 114, 182, 0.22);
+}
+
+/* Bulle de prix avec prix actuel + ancien prix barré */
+.kitty-price-tag {
+  background-color: var(--rose-fonce);
+  color: #ffffff;
+  border-radius: 9999px;
+  box-shadow: 0 4px 10px rgba(15, 23, 42, 0.25);
+}
+
+/* Effet zoom doux sur les images des cartes */
+article img {
+  transition: transform 0.3s ease;
+}
+
+article:hover img {
+  transform: scale(1.03);
+}
